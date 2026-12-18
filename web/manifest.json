@@ -1,6 +1,6 @@
 {
-    "name": "qr_converter",
-    "short_name": "qr_converter",
+    "name": "QR Studio",
+    "short_name": "QR Studio",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
